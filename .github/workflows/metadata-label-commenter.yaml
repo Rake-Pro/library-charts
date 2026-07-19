@@ -19,7 +19,7 @@ permissions:
 jobs:
   comment:
     name: Label commenter
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-latest
     steps:
     - uses: getsentry/action-github-app-token@v1
       id: get-app-token
