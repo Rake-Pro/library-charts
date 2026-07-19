@@ -54,9 +54,9 @@ jobs:
       with:
         fetch-depth: 0
 
-    - uses: actions/setup-go@v2
+    - uses: actions/setup-go@v6
       with:
-        go-version: '^1.16'
+        go-version-file: go.mod
 
     # Get values for cache paths to be used in later steps
     - id: go-cache-paths
